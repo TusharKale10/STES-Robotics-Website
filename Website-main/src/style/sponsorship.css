@@ -1,0 +1,13 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.header1  {
+    margin: 10rem auto;
+    padding: 1rem;
+}
+.header1 h1{
+    font-size: 2.5rem;
+}
+
